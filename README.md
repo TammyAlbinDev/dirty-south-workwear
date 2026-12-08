@@ -113,3 +113,64 @@ Level 2 - Week 8 Capstone Project
 Dirty South Workwear
 
 Work Hard. Gear Up.
+
+
+---
+
+## Development Tracker
+
+### Day 1 - Concept and Setup
+- Selected Dirty South Workwear as my business theme.
+- Created a new GitHub repository from scratch.
+- Created index.html, script.js, and README.md.
+- Established six products, prices, store hours, and contact information.
+- Configured and deployed a separate Render proxy.
+
+### Day 2 - Interface and AI Chatbot
+- Built a responsive storefront using semantic HTML and Tailwind CSS.
+- Created the navigation, hero, products, hours, location, and chat sections.
+- Connected the chatbot to the Render proxy using fetch().
+- Added loading messages and error handling.
+- Configured a strict business-specific AI system prompt.
+
+### Day 3 - Coding Challenges and Deployment
+- Completed Challenge A: Products from data.
+- Used an array of objects, forEach(), and createElement().
+- Completed Challenge B: Category filter.
+- Used filter() and click event listeners.
+- Created separate Git commits for both challenges.
+- Deployed the website using GitHub Pages.
+- Tested both challenges and the chatbot on the live website.
+
+### Day 4 - Testing, Security, and Documentation
+- Tested mobile and laptop screen layouts.
+- Tested chatbot loading, empty input, and network errors.
+- Tested off-topic questions and attempts to override the system prompt.
+- Improved the chatbot's response to discount questions.
+- Checked frontend code and Git history for exposed API keys.
+- Inspected browser network requests for API key exposure.
+- Completed the README documentation.
+
+### Day 5 - Presentation Preparation
+- Prepare the three required submission links.
+- Verify the live website and Render proxy.
+- Practice demonstrating both coding challenges.
+- Prepare to explain the AI request and response process.
+- Complete the instructor's live skill check.
+
+Status: Presentation and skill check pending.
+
+## Personal Reflection
+
+This capstone project helped me bring together the skills I learned throughout Level 2. I built Dirty South Workwear from scratch using HTML, Tailwind CSS, and JavaScript.
+
+One of my biggest challenges was connecting my GitHub repository and getting my local and remote files synchronized. I worked through the problem and successfully pushed my project to GitHub.
+
+Another challenge was making sure my AI chatbot stayed within the business's scope. I improved my system prompt and tested questions about products, prices, discounts, and unrelated topics.
+
+I also learned how to protect an API key by using a backend proxy and Render environment variables instead of placing the key in frontend JavaScript.
+
+This project helped me better understand how frontend development, backend services, APIs, GitHub, and deployment work together.
+
+The development tracker is organized by the assignment's recommended milestones rather than exact calendar dates.
+
