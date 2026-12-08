@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dirty South Workwear</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-900">
+
+  <!-- HEADER AND NAVIGATION -->
+
+  <header class="bg-black text-yellow-400 p-6">
+
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+
+      <h1 class="text-3xl font-black uppercase">
+        Dirty South Workwear
+      </h1>
+
+      <nav aria-label="Main navigation" class="flex flex-wrap justify-center gap-5 font-bold">
+
+        <a href="#home" class="hover:text-white">Home</a>
+        <a href="#products" class="hover:text-white">Products</a>
+        <a href="#hours" class="hover:text-white">Hours</a>
+        <a href="#location" class="hover:text-white">Location</a>
+        <a href="#chat" class="hover:text-white">AI Assistant</a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+
+  <main>
+
+    <!-- HERO SECTION -->
+
+    <section id="home" class="bg-gray-900 text-white text-center py-24 px-6">
+
+      <p class="text-yellow-400 font-bold uppercase tracking-widest mb-4">
+        Louisiana Workwear
+      </p>
+
+      <h2 class="text-4xl md:text-6xl font-black mb-6">
+        WORK HARD. GEAR UP.
+      </h2>
+
+      <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8">
+        Dependable workwear for hardworking people.
+        Built for the job. Tough enough for the Dirty South.
+      </p>
+
+      <a href="#products"
+        class="inline-block bg-yellow-400 text-black font-bold px-8 py-4 rounded-lg hover:bg-yellow-500">
+        Shop Workwear
+      </a>
+
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+
+    <section id="products" class="max-w-7xl mx-auto py-16 px-6">
+
+      <h2 class="text-4xl font-black text-center mb-4">
+        Our Products
+      </h2>
+
+      <p class="text-center text-gray-600 mb-8">
+        Gear up for your next tough job.
+      </p>
+
+      <!-- Challenge B: Category Filter Buttons -->
+
+      <div id="filters" class="flex flex-wrap justify-center gap-3 mb-10">
+
+        <button type="button" data-category="All"
+          class="bg-yellow-400 text-black font-bold px-5 py-3 rounded-lg hover:bg-yellow-500">
+          All
+        </button>
+
+        <button type="button" data-category="Footwear"
+          class="bg-black text-white font-bold px-5 py-3 rounded-lg hover:bg-gray-700">
+          Footwear
+        </button>
+
+        <button type="button" data-category="Clothing"
+          class="bg-black text-white font-bold px-5 py-3 rounded-lg hover:bg-gray-700">
+          Clothing
+        </button>
+
+        <button type="button" data-category="Safety"
+          class="bg-black text-white font-bold px-5 py-3 rounded-lg hover:bg-gray-700">
+          Safety
+        </button>
+
+      </div>
+
+      <!-- Challenge A: JavaScript creates product cards here -->
+
+      <div id="product-list"
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      </div>
+
+    </section>
+
+    <!-- WHY SHOP WITH US -->
+
+    <section class="bg-yellow-400 text-black py-12 px-6">
+
+      <h2 class="text-3xl font-black text-center mb-8">
+        Built for Hardworking People
+      </h2>
+
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+
+        <article class="bg-white rounded-lg p-6 shadow">
+
+          <p class="text-4xl mb-3">💪</p>
+
+          <h3 class="text-xl font-bold mb-2">
+            Tough Gear
+          </h3>
+
+          <p>
+            Workwear designed for demanding jobs.
+          </p>
+
+        </article>
+
+        <article class="bg-white rounded-lg p-6 shadow">
+
+          <p class="text-4xl mb-3">🦺</p>
+
+          <h3 class="text-xl font-bold mb-2">
+            Jobsite Essentials
+          </h3>
+
+          <p>
+            Clothing, footwear and safety gear for your workday.
+          </p>
+
+        </article>
+
+        <article class="bg-white rounded-lg p-6 shadow">
+
+          <p class="text-4xl mb-3">⚜️</p>
+
+          <h3 class="text-xl font-bold mb-2">
+            Louisiana Proud
+          </h3>
+
+          <p>
+            Southern work ethic and dependable service.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- STORE HOURS AND LOCATION -->
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 py-16 px-6">
+
+      <!-- STORE HOURS -->
+
+      <section id="hours" class="bg-white rounded-xl shadow-lg p-8">
+
+        <h2 class="text-3xl font-black mb-6">
+          🕒 Store Hours
+        </h2>
+
+        <div class="space-y-4">
+
+          <div class="flex justify-between gap-4 border-b pb-3">
+
+            <span class="font-bold">Monday - Friday</span>
+            <span>7 AM - 6 PM</span>
+
+          </div>
+
+          <div class="flex justify-between gap-4 border-b pb-3">
+
+            <span class="font-bold">Saturday</span>
+            <span>8 AM - 4 PM</span>
+
+          </div>
+
+          <div class="flex justify-between gap-4">
+
+            <span class="font-bold">Sunday</span>
+            <span class="text-red-600 font-bold">Closed</span>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- STORE LOCATION -->
+
+      <section id="location" class="bg-white rounded-xl shadow-lg p-8">
+
+        <h2 class="text-3xl font-black mb-6">
+          📍 Store Location
+        </h2>
+
+        <address class="not-italic space-y-3">
+
+          <p class="font-bold">
+            Dirty South Workwear
+          </p>
+
+          <p>123 Workwear Way</p>
+
+          <p>Walker, Louisiana 70785</p>
+
+          <p>Phone: (225) 555-0148</p>
+
+          <p class="break-all">
+            Email: sales@dirtysouthworkwear.example
+          </p>
+
+        </address>
+
+        <p class="text-sm text-gray-500 mt-4">
+          Demonstration store for an educational project.
+        </p>
+
+      </section>
+
+    </div>
+
+    <!-- AI CHATBOT SECTION -->
+
+    <section id="chat" class="bg-gray-900 text-white py-16 px-6">
+
+      <div class="max-w-3xl mx-auto">
+
+        <h2 class="text-4xl font-black text-yellow-400 text-center mb-4">
+          🤖 Ask Dirty South
+        </h2>
+
+        <p class="text-center text-gray-300 mb-8">
+          Have questions about our products, prices,
+          store hours or location? Our AI store assistant
+          is here to help.
+        </p>
+
+        <div class="bg-white text-black rounded-xl shadow-lg p-6">
+
+          <!-- Chat Message Window -->
+
+          <div id="chat-window"
+            role="log"
+            aria-live="polite"
+            aria-label="Chat messages"
+            class="bg-gray-100 border rounded-lg h-80 overflow-y-auto p-4 mb-5 space-y-4">
+
+            <div class="bg-yellow-100 rounded-lg p-4">
+
+              <p class="font-bold mb-2">
+                Dirty South Assistant
+              </p>
+
+              <p>
+                Welcome to Dirty South Workwear!
+                Ask me about our products, prices,
+                store hours or location.
+              </p>
+
+            </div>
+
+          </div>
+
+          <!-- Customer Question Form -->
+
+          <form id="chat-form">
+
+            <label for="question" class="block font-bold mb-2">
+              Your Question
+            </label>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+
+              <input
+                id="question"
+                type="text"
+                placeholder="How much are the work boots?"
+                class="flex-1 min-w-0 border border-gray-400 rounded-lg p-3">
+
+              <button
+                id="send-btn"
+                type="submit"
+                class="bg-yellow-400 text-black font-bold px-6 py-3 rounded-lg hover:bg-yellow-500">
+
+                Send
+
+              </button>
+
+            </div>
+
+          </form>
+
+          <!-- Loading and Error Messages -->
+
+          <p id="status"
+            role="status"
+            aria-live="polite"
+            class="font-bold mt-4">
+          </p>
+
+          <p class="text-sm text-gray-500 mt-4">
+            Our assistant only answers questions about
+            Dirty South Workwear.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="bg-black text-white text-center py-8 px-6">
+
+    <p class="text-yellow-400 text-xl font-black">
+      DIRTY SOUTH WORKWEAR
+    </p>
+
+    <p class="mt-2">
+      Work Hard. Gear Up.
+    </p>
+
+    <p class="text-gray-400 text-sm mt-4">
+      &copy; 2026 Dirty South Workwear.
+      Level 2 Capstone Project.
+    </p>
+
+  </footer>
+
+  <!-- JavaScript -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
