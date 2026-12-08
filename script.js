@@ -101,3 +101,57 @@ function showProducts(items) {
 // Display all products when the page loads
 
 showProducts(products);
+
+
+// Challenge B: Category filter
+
+// Get all category buttons
+
+const filterButtons = document.querySelectorAll("#filters button");
+
+// Add a click event to each button
+
+filterButtons.forEach(function(button) {
+
+  button.addEventListener("click", function() {
+
+    // Get the selected category
+
+    const category = button.dataset.category;
+
+    // Show all products or filter by category
+
+    if (category === "All") {
+
+      showProducts(products);
+
+    } else {
+
+      const filteredProducts = products.filter(function(product) {
+
+        return product.category === category;
+
+      });
+
+      showProducts(filteredProducts);
+
+    }
+
+    // Reset all button colors
+
+    filterButtons.forEach(function(btn) {
+
+      btn.classList.remove("bg-yellow-400", "text-black");
+      btn.classList.add("bg-black", "text-white");
+
+    });
+
+    // Highlight the selected button
+
+    button.classList.remove("bg-black", "text-white");
+    button.classList.add("bg-yellow-400", "text-black");
+
+  });
+
+});
+
