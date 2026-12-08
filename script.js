@@ -155,3 +155,159 @@ filterButtons.forEach(function(button) {
 
 });
 
+// Dirty South Workwear AI chatbot
+
+const proxyUrl = "https://dirty-south-proxy.onrender.com/chat";
+
+
+// Get the chatbot HTML elements
+
+const chatWindow = document.getElementById("chat-window");
+const chatForm = document.getElementById("chat-form");
+const questionBox = document.getElementById("question");
+const sendButton = document.getElementById("send-btn");
+const statusText = document.getElementById("status");
+
+// Display a message in the chat window
+
+function addMessage(sender, message) {
+
+  const messageBox = document.createElement("div");
+
+  if (sender === "You") {
+
+    messageBox.className =
+      "bg-gray-200 rounded-lg p-4";
+
+  } else {
+
+    messageBox.className =
+      "bg-yellow-100 rounded-lg p-4";
+
+  }
+
+  const senderName = document.createElement("p");
+
+  senderName.className = "font-bold mb-2";
+  senderName.textContent = sender;
+
+  const messageText = document.createElement("p");
+
+  messageText.className = "whitespace-pre-wrap";
+  messageText.textContent = message;
+
+  messageBox.appendChild(senderName);
+  messageBox.appendChild(messageText);
+
+  chatWindow.appendChild(messageBox);
+
+  // Automatically scroll to the newest message
+
+  chatWindow.scrollTop = chatWindow.scrollHeight;
+
+}
+
+// Send the customer's question to the proxy
+
+async function askDirtySouth(event) {
+
+  // Prevent the form from refreshing the page
+
+  event.preventDefault();
+
+  const message = questionBox.value.trim();
+
+  // Check for an empty question
+
+  if (message === "") {
+
+    statusText.textContent = "Please enter a question.";
+    statusText.className = "font-bold mt-4 text-red-600";
+
+    return;
+
+  }
+
+  // Display the customer's question
+
+  addMessage("You", message);
+
+  questionBox.value = "";
+
+  // Show the loading message
+
+  statusText.textContent = "Thinking...";
+  statusText.className = "font-bold mt-4 text-gray-600";
+
+  // Prevent multiple requests while waiting
+
+  sendButton.disabled = true;
+  sendButton.classList.add("opacity-50");
+
+  try {
+
+    // Send the question to our Render proxy
+
+    const response = await fetch(proxyUrl, {
+
+      method: "POST",
+
+      headers: {
+        "Content-Type": "application/json"
+      },
+
+      body: JSON.stringify({
+        message: message
+      })
+
+    });
+
+    const data = await response.json();
+
+    // Check for server errors
+
+    if (!response.ok) {
+
+      statusText.textContent =
+        data.error || "Something went wrong.";
+
+      statusText.className =
+        "font-bold mt-4 text-red-600";
+
+      return;
+
+    }
+
+    // Display the AI assistant's reply
+
+    addMessage("Dirty South Assistant", data.reply);
+
+    statusText.textContent = "";
+
+  } catch (error) {
+
+    // Handle connection errors
+
+    statusText.textContent =
+      "Can't reach the assistant. Please try again.";
+
+    statusText.className =
+      "font-bold mt-4 text-red-600";
+
+  } finally {
+
+    // Enable the send button again
+
+    sendButton.disabled = false;
+    sendButton.classList.remove("opacity-50");
+
+    questionBox.focus();
+
+  }
+
+}
+
+// Run the chatbot when the form is submitted
+
+chatForm.addEventListener("submit", askDirtySouth);
+
