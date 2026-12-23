@@ -174,3 +174,4 @@ This project helped me better understand how frontend development, backend servi
 
 The development tracker is organized by the assignment's recommended milestones rather than exact calendar dates.
 
+The system prompt for the Dirty South Workwear AI Assistant is located in my proxy-key repository.
